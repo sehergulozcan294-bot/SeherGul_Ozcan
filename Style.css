@@ -1,0 +1,20 @@
+p{
+color: #72bcd8;
+ background-color: #efef90;
+}
+body {
+background-color: #F5F5DC;
+}
+h1{
+    color: #72bcd8;
+    background-color: #efef90;
+    text-align: center;
+}
+img{
+   width: 40%;
+   border: solid 8px #efef90;
+   display: block;
+   margin-left: auto;
+   margin-right: auto;
+   border-radius: 5%;
+}
